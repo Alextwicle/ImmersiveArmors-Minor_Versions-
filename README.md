@@ -1,5 +1,9 @@
 # This Is a Fork of [Immersive Armors](https://github.com/Luke100000/ImmersiveArmors)
 
+#Currently immersive armors supports 26.3 now
+This fork is pointless ATM, so use their mod instead (:
+##Should they chose not to support 26.4 or a different modern version in the future, this will be re-maintained, until then simply use their mod
+
 ## Immersive Armors m-Vus is a modern forward-port of Immersive Armors
 The team behind Immersive Armors has stated that they will not be supporting versions of the game newer than 26.2, likely until the sift update comes out...
 I have a modpack to maintain... I cant wait until the sift update to upgrade the game version, my player-base would kill me!
